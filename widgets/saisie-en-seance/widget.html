@@ -1,0 +1,46 @@
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F5FA;color:#161A33;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:14px}
+#app{padding:14px 18px}
+h1{margin:0;font-size:22px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.sp{flex:1}
+.row,.r{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.row{justify-content:flex-start}
+.cols{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.colL{flex:1 1 280px;min-width:260px}
+.colR{flex:999 1 520px;min-width:0}
+.card{background:#fff;border:1px solid #DCDFEA;border-radius:12px;margin-bottom:12px}
+.pad{padding:16px 18px}
+.lab{font-size:13px;color:#4A5068}
+.nm{font-size:21px;font-weight:700}
+.chip{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:12px;white-space:normal;line-height:1.35}
+.bar{position:sticky;bottom:0;background:#fff;padding:12px 0 2px;margin-top:14px;border-top:1px solid #EAECF4}
+.chip.big{font-size:13px;padding:5px 12px}
+.red{background:#FEE4E2;color:#B42318}.org{background:#FEF0C7;color:#93370D}.blu{background:#E0E7FF;color:#1D2A8F}.gry{background:#EAECF0;color:#475467}.grn{background:#DCFAE6;color:#05603A}
+.stu{display:block;width:100%;text-align:left;font:inherit;background:#fff;border:0;border-top:1px solid #EAECF4;padding:10px 16px;cursor:pointer;min-height:44px}
+.stu.cur{background:#EEF1FF}
+.stu:hover{background:#F5F7FF}
+.lst{max-height:520px;overflow:auto}
+.srch{padding:0 14px 10px}
+.fld{width:100%;font:inherit;border:1px solid #C5CAD9;border-radius:8px;padding:9px 12px;background:#fff;min-height:40px}
+.fld.sm{width:auto;min-width:150px}
+.fld.req{border-color:#B42318}
+textarea.fld{resize:vertical}
+.fl{font-size:12.5px;font-weight:600;color:#33385A;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{font:inherit;border:1px solid #C5CAD9;background:#fff;border-radius:99px;padding:7px 14px;min-height:40px;cursor:pointer}
+.pill.on{background:#E0E7FF;border-color:#3B5BDB;font-weight:600;color:#1D2A8F}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.stp{font:inherit;font-weight:600;text-align:left;border:0;border-top:3px solid #C5CAD9;background:transparent;color:#4A5068;padding:8px 0;cursor:pointer}
+.stp.on{border-top-color:#000091;color:#000091}
+.prev{background:#F7F8FC;border-radius:8px;padding:11px 14px;margin-top:14px}
+.warn{background:#FEF0C7;color:#93370D;border-radius:8px;padding:9px 14px;margin-top:10px;font-weight:600}
+.errb{background:#FEE4E2;color:#B42318;border-radius:8px;padding:10px 14px;margin-top:14px;font-weight:600}
+.okb{background:#DCFAE6;color:#05603A;border-radius:8px;padding:10px 14px;margin-top:14px;font-weight:600}
+.btn{font:inherit;font-weight:600;border:0;color:#fff;background:#000091;border-radius:8px;padding:10px 18px;min-height:44px;cursor:pointer}
+.btn2{font:inherit;font-weight:600;border:1px solid #000091;color:#000091;background:#fff;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
+.actr{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 12px;border:1px solid #EAECF4;border-radius:8px;margin-top:6px;background:#F7F8FC}.actr.new{background:#EEF1FF;border-color:#C7D2FE}.btn2.xs{min-height:32px;padding:4px 10px}
+</style>
+<div id="app">Chargement…</div>

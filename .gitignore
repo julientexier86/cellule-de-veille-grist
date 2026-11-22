@@ -1,0 +1,6 @@
+*.grist-bak
+.DS_Store
+*.swp
+# Ne jamais versionner de données d'élèves
+*.csv.private
+export-*.grist
