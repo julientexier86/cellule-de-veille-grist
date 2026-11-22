@@ -186,7 +186,8 @@ Les identifiants (colonnes `Eleve`, `Cellule`, `Responsable`…) sont des réfé
 | `Signale_par` | Ref:Personnels | saisie |  |
 | `Motifs` | ChoiceList | saisie |  |
 | `Description` | Text | saisie |  |
-| `Statut` | Choice | saisie |  |
+| `Statut` | Choice | saisie | Nouveau, À l'ordre du jour, Traité, Classé |
+| `Cellule_integree` | Ref:Cellules | automatique | renseignée par le bouton « Intégrer à la cellule » |
 
 ### Table `BilansAnnuels`
 

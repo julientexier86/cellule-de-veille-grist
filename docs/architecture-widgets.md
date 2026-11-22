@@ -1,6 +1,6 @@
 # Architecture des widgets personnalisés
 
-Six pages du document utilisent un widget Grist « personnalisé » dont le code (HTML et JavaScript) est stocké dans les options du widget (constructeur de widget personnalisé). Les sources sont dans `widgets/<nom>/widget.html` et `widgets/<nom>/widget.js`.
+Huit pages du document utilisent un widget Grist « personnalisé » dont le code (HTML et JavaScript) est stocké dans les options du widget (constructeur de widget personnalisé). Les sources sont dans `widgets/<nom>/widget.html` et `widgets/<nom>/widget.js`.
 
 ## Principes communs
 
@@ -28,6 +28,8 @@ Le plus complet.
 
 - `compte-rendu-imprimable` : une séance, tableau des suivis et des actions ; case « inclure les observations ».
 - `fiche-eleve` : recherche d'un élève ; historique des suivis, actions, signalements.
+- `integrer-signalements` : liste des signalements « Nouveau » ou « À l'ordre du jour », choix de la cellule cible. Pour chaque élève : si un suivi existe déjà dans cette cellule, ajout du texte (« [Signalement du … par …] … ») aux observations et cochage des motifs ; sinon création d'un suivi sans statut. Les signalements passent à « À l'ordre du jour » et mémorisent la cellule (`Cellule_integree`). Les motifs sont rapprochés par leurs cinq premières lettres. Remarque : la création d'un suivi comptant une séance, un élève sans suivi antérieur apparaît « en veille » dès l'intégration ; le statut se précise à la saisie en séance.
+- `synthese-par-classe` : élèves `En_veille` regroupés par classe (professeur principal le plus fréquent), colonnes limitées : difficultés (hors situation personnelle, sauf case « point de vigilance » sans détail), objectif, action, réexamen. Décochage par élève avant impression ; une feuille A4 portrait par classe.
 - `echeances-a-imprimer` : réexamens, actions et veilles trop longues dans un horizon choisi.
 - `bilan-annuel` : calcul des chiffres clés ; `AddRecord` ou `UpdateRecord` dans `BilansAnnuels` à l'archivage.
 - `mode-d-emploi` : texte et bouton d'initialisation des référentiels (ajoute uniquement les lignes manquantes dans `Parametres`, `Indicateurs`, `Motifs`, `Personnels`).

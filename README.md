@@ -62,7 +62,8 @@ Il est volontairement **simple à reprendre** : tout tient dans un seul document
 | Retrouver l'historique | Page « Fiche élève » : tous les suivis, actions et signalements d'un élève, imprimable |
 | Rendre compte | « Compte rendu de séance » et « Échéances à imprimer » : versions imprimables (PDF) |
 | Faire le bilan | « Bilan annuel » : chiffres clés de l'année, archivage et comparaison d'une année à l'autre |
-| Recueillir les signalements | Formulaire destiné aux enseignants alimentant la table Signalements |
+| Recueillir les signalements | Formulaire destiné aux enseignants alimentant la table Signalements ; bouton « Intégrer à la cellule » pour les verser en un clic dans le suivi d'une séance |
+| Informer les professeurs principaux | Page « Synthèse par classe » : une feuille imprimable par classe, limitée aux informations partageables |
 | Protéger | Règles d'accès : les lecteurs ne voient pas les champs sensibles |
 
 ## 3. Démarrage rapide (15 minutes)
@@ -126,7 +127,8 @@ Page **« 1 · Saisie en séance »**.
 | **2 · Tableau de bord** | Indicateurs clés, listes « à traiter », graphiques |
 | **3 · Ordre du jour** | Élèves à examiner, raison, dernier statut, réexamen prévu |
 | **Échéances à imprimer** | Réexamens, actions et veilles trop longues, à 7, 14, 30 ou 60 jours, imprimable |
-| **4 · Signalements** | Signalements des enseignants ; sous-page « Formulaire de signalement » |
+| **4 · Signalements** | Signalements des enseignants, avec le bouton « Intégrer à la cellule » ; sous-page « Formulaire de signalement » |
+| **Synthèse par classe (professeurs principaux)** | Une feuille par classe (élèves en veille, difficultés, objectif, mesures, prochain point), relecture avant impression |
 | **5 · Compte rendu de séance** | Consultation d'une séance et version imprimable |
 | **Tous les suivis** | Tableau compact de tous les suivis : Élève et Classe figés, motifs regroupés, filtres épinglés (séance, statut, classe, responsable), couleurs par statut |
 | **Actions** | Suivi des actions décidées, mise en évidence des retards |
@@ -197,7 +199,7 @@ La description complète des colonnes et des formules est dans [`docs/modele-de-
 
 ## 10. Les widgets personnalisés (code)
 
-Six pages utilisent un **widget personnalisé** Grist (HTML et JavaScript sans dépendance externe). Leur code source est fourni lisible dans [`widgets/`](widgets/) ; il est aussi intégré dans le fichier `.grist`.
+Huit pages utilisent un **widget personnalisé** Grist (HTML et JavaScript sans dépendance externe). Leur code source est fourni lisible dans [`widgets/`](widgets/) ; il est aussi intégré dans le fichier `.grist`.
 
 | Dossier | Rôle | Accès Grist demandé |
 |---|---|---|
@@ -205,6 +207,8 @@ Six pages utilisent un **widget personnalisé** Grist (HTML et JavaScript sans d
 | `widgets/compte-rendu-imprimable` | Compte rendu d'une séance, impression | complet (lecture) |
 | `widgets/fiche-eleve` | Historique d'un élève, impression | complet (lecture) |
 | `widgets/echeances-a-imprimer` | Échéances, impression | complet (lecture) |
+| `widgets/integrer-signalements` | Intégration des signalements dans une cellule | complet (lecture et écriture) |
+| `widgets/synthese-par-classe` | Synthèse imprimable pour les professeurs principaux | complet (lecture) |
 | `widgets/bilan-annuel` | Bilan, archivage dans `BilansAnnuels` | complet (lecture et écriture sur `BilansAnnuels`) |
 | `widgets/mode-d-emploi` | Mode d'emploi, initialisation des référentiels | complet (écriture sur les référentiels uniquement) |
 
@@ -277,6 +281,8 @@ Plus de détails dans [`docs/depannage.md`](docs/depannage.md).
     ├── compte-rendu-imprimable/
     ├── fiche-eleve/
     ├── echeances-a-imprimer/
+    ├── integrer-signalements/
+    ├── synthese-par-classe/
     ├── bilan-annuel/
     └── mode-d-emploi/
 ```

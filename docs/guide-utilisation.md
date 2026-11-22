@@ -7,7 +7,8 @@ Ce guide complète le [README](../README.md). Il décrit un déroulé type d'une
 1. Page **« 3 · Ordre du jour »** : liste des élèves à examiner. La colonne « Raison » indique pourquoi chaque élève figure à l'ordre du jour : nouveau signalement, réexamen prévu, en veille sans date de réexamen.
 2. Page **« 2 · Tableau de bord »** : six indicateurs (élèves en veille, élèves à examiner, veilles trop longues, actions en retard, part des décisions réalisées, délai moyen avant levée), trois listes « à traiter » et trois graphiques.
 3. Page **« Échéances à imprimer »** : choisir l'horizon (7, 14, 30 ou 60 jours) et imprimer pour la réunion.
-4. Si des enseignants ont utilisé le formulaire, ouvrir **« 4 · Signalements »** et vérifier les nouveaux signalements.
+4. Si des enseignants ont utilisé le formulaire, ouvrir **« 4 · Signalements »** : choisir la cellule dans « Intégrer à », puis cliquer sur **Intégrer** (ou **Tout intégrer**) ; l'élève apparaît dans la séance avec le texte du signalement et les motifs cochés. **Classer sans suite** ferme un signalement sans intégration.
+5. Pour informer les professeurs principaux, ouvrir **« Synthèse par classe »**, décocher les élèves à ne pas faire figurer, relire les textes puis imprimer (remise en main propre).
 
 ## Pendant la séance
 
