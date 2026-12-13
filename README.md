@@ -1,5 +1,13 @@
 # Cellule de veille — modèle Grist pour EPLE
 
+## VIGIE 4.1 · 13 décembre 2026
+
+[Télécharger le modèle vierge](modele/VIGIE-4.1.grist?raw=true) · [Consulter les huit widgets](vigie-4.1/widgets)
+
+Importez le fichier dans un espace Grist privé. Vérifiez les règles d’accès et les paramètres de l’année, puis faites un essai avec des élèves fictifs avant toute utilisation. Cette archive provient de la version de test 4.1. Elle ne contient ni dossiers élèves ni historique de saisie. Les fonctions génériques des personnels et les motifs sont préremplis. Les extensions GPDS et l’espace enseignant séparé ne sont pas inclus dans cette édition.
+
+## Version 2 et documentation historique
+
 > Un modèle [Grist](https://www.getgrist.com) clé en main pour piloter la **cellule de veille** d'un collège ou d'un lycée : repérer les élèves à examiner, conduire la séance, décider, suivre les actions, mesurer les effets et produire les comptes rendus.
 
 ![Licence AGPL-3.0](https://img.shields.io/badge/licence-AGPL--3.0-blue)
