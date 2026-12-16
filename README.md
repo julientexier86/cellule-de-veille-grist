@@ -7,6 +7,14 @@
 > **Confidentialité**  
 > Le dépôt est public. Travaillez dans un espace Grist privé. Ne déposez jamais ici de copie renseignée, d’export nominatif ou de capture contenant des données d’élèves, y compris dans un signalement de problème.
 
+## Mode d’emploi
+
+- [**Guide complet • PDF, 14 pages**](docs/VIGIE-Guide.pdf) — Installer VIGIE, importer les élèves, conduire une séance et préparer le bilan annuel.
+- [**Fiche de séance • PDF, 1 page**](docs/VIGIE-Fiche-seance.pdf) — Imprimer les vérifications à faire avant, pendant et après la réunion.
+- [**Télécharger le guide interactif • HTML**](https://github.com/julientexier86/cellule-de-veille-grist/raw/refs/heads/main/docs/VIGIE-Guide.html) — Ouvrir le fichier téléchargé dans un navigateur pour consulter le guide hors connexion et cocher les étapes de la séance.
+
+Le guide du 16 décembre 2026 distingue le modèle public 4.1 de l’accueil 5.1 utilisé au collège. Les exemples sont fictifs. Pour une première prise en main, suivez l’exercice de la page 6.
+
 ## Que contient le modèle du 13 décembre 2026 ?
 
 Le fichier ne contient aucun élève, signalement, suivi, action, compte rendu de séance, bilan annuel, historique de saisie ou pièce jointe. Les six motifs de repérage, les sept fonctions génériques, les paramètres et la ligne des indicateurs sont déjà en place.
