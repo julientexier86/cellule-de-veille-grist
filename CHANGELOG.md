@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## 5.5.0 · 16 décembre 2026 · De la séance au courriel du professeur principal
+
+- **Agir → Communiquer avec les PP** ouvre la dernière séance clôturée. Les raccourcis de l’accueil et de fin de séance donnent accès au même outil. Chaque classe a son brouillon Thunderbird, à relire avant téléchargement individuel ou groupé.
+- **Conduire** conserve la saisie en cours dans un brouillon distinct de la décision. Les conflits de modification sont signalés et les brouillons en attente empêchent la clôture.
+- **Piloter** présente les demandes à rattacher et les points à revoir. La direction peut contrôler le premier import PRONOTE et alimenter la liste des classes.
+- Les étapes du GPDS sont datées. La clôture conserve la classe, le PP et la mesure de chaque décision. Le bilan aide à préparer la rentrée sans reconduire automatiquement les dossiers.
+
+**Déjà utilisateur de VIGIE ?** L’import crée un nouveau document. Il ne met pas à jour votre base. Faites une sauvegarde complète, conservez vos données dans votre espace privé et testez sur une copie. La 5.5 ajoute des tables, des colonnes et des règles d’accès. Remplacer uniquement les composants laisserait votre document incomplet.
+
 ## 5.0.1 · 16 décembre 2026 · Un formulaire guidé pour la Cellule de veille
 
 Dans **Enseignants · Mes échanges**, identifiez l’élève, décrivez les faits et précisez, si vous le souhaitez, les aides déjà essayées et vos attentes. Relisez la demande avant de confirmer. Le nom de la Cellule de veille apparaît en toutes lettres. Le fil reste disponible pour les réponses et les compléments.

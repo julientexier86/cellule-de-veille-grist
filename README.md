@@ -1,33 +1,37 @@
-# VIGIE 5.0.1 · Cellule de veille
+# VIGIE 5.5.0 · Cellule de veille
 
 VIGIE aide les collèges à recueillir les observations des enseignants, préparer les réunions de la Cellule de veille et suivre les décisions prises pour chaque élève. Il fonctionne dans Grist. Les dix modules sont intégrés aux fichiers proposés ici.
 
-**[Ouvrir le guide interactif](https://julientexier86.github.io/repertoire-projets/vigie/)** · [Consulter la release 5.0.1](https://github.com/julientexier86/cellule-de-veille-grist/releases/tag/v5.0.1)
+**[Ouvrir le guide interactif](https://julientexier86.github.io/repertoire-projets/vigie/)** · [Consulter la release 5.5.0](https://github.com/julientexier86/cellule-de-veille-grist/releases/tag/v5.5.0)
 
 ## Par où commencer ?
 
 | Votre besoin | Ressource |
 | --- | --- |
-| Découvrir VIGIE avec six élèves fictifs | [Télécharger Découverte](https://github.com/julientexier86/cellule-de-veille-grist/releases/download/v5.0.1/VIGIE-5.0.1-Decouverte.grist) |
-| Installer VIGIE dans votre établissement | [Télécharger le modèle vierge (.grist)](https://github.com/julientexier86/cellule-de-veille-grist/releases/download/v5.0.1/VIGIE-5.0.1-Installation.grist) |
+| Découvrir VIGIE avec six élèves fictifs | [Télécharger Découverte](https://github.com/julientexier86/cellule-de-veille-grist/releases/download/v5.5.0/VIGIE-5.5.0-Decouverte.grist) |
+| Installer VIGIE dans votre établissement | [Télécharger le modèle vierge (.grist)](https://github.com/julientexier86/cellule-de-veille-grist/releases/download/v5.5.0/VIGIE-5.5.0-Installation.grist) |
 | Signaler une situation ou lire une réponse | [Mode d’emploi enseignant](docs/formulaire-enseignant.md) |
 | Préparer la liste des élèves | [Gabarit Excel](modele/gabarit-import-eleves.xlsx) |
 | Imprimer le guide ou préparer une réunion | [Guide complet · 14 pages](docs/VIGIE-Guide.pdf) · [Fiche de séance · 1 page](docs/VIGIE-Fiche-seance.pdf) |
 
 **Vous rejoignez une équipe déjà équipée ?** Demandez à la direction le lien privé du collège. Vous n’avez aucun fichier à importer. Le dépôt GitHub est public et ne reçoit aucun signalement.
 
-## Ce qui change dans la version 5.0.1
+## VIGIE 5.5.0 · De la séance au courriel du professeur principal
 
-Le formulaire **Signaler une situation à la Cellule de veille** guide l’enseignant en trois étapes. Il peut préciser les faits, les aides déjà tentées et la réponse attendue. Une fenêtre permet de relire la demande et de revenir à la saisie avant de confirmer. Le nom de la Cellule de veille apparaît en toutes lettres dans le formulaire.
+- **Agir → Communiquer avec les PP** ouvre la dernière séance clôturée. Les raccourcis de l’accueil et de fin de séance donnent accès au même outil. Chaque classe a son brouillon Thunderbird, à relire avant téléchargement individuel ou groupé.
+- **Conduire** conserve la saisie en cours dans un brouillon distinct de la décision. Les conflits de modification sont signalés et les brouillons en attente empêchent la clôture.
+- **Piloter** présente les demandes à rattacher et les points à revoir. La direction peut contrôler le premier import PRONOTE et alimenter la liste des classes.
+- Les étapes du GPDS sont datées. La clôture conserve la classe, le PP et la mesure de chaque décision. Le bilan aide à préparer la rentrée sans reconduire automatiquement les dossiers.
 
 ## Première installation
 
 1. Téléchargez **Découverte**. Connectez-vous à [Grist](https://grist.numerique.gouv.fr/) puis ouvrez un espace privé.
-2. Cliquez sur **Importer un fichier** et sélectionnez le fichier portant l’extension `.grist`. Ouvrez **Accueil**, puis **03 Conduire** pour parcourir la séance fictive. Le guide propose un exercice à la page 6.
+2. Cliquez sur **Ajouter → Importer un document** et sélectionnez le fichier portant l’extension `.grist`. Ouvrez **Accueil**, puis **03 Conduire** pour parcourir la séance fictive. Le guide propose un exercice à la page 6.
 3. Testez les accès décrits ci-dessous. Les adresses de démonstration sont fictives. Utilisez des comptes de test distincts.
 4. Importez séparément **Installation** dans un espace privé. Ce modèle contient les réglages de départ, six motifs et sept fonctions génériques. Les tables des élèves, suivis, séances, actions, habilitations et échanges sont vides.
 5. Dans **Paramètres et référentiels**, vérifiez l’année scolaire et les seuils d’alerte. Adaptez **Personnels** et configurez les accès du nouveau document.
-6. Dans **Base élèves**, importez une extraction autorisée. Associez les colonnes aux champs existants et contrôlez l’aperçu avant validation. Vérifiez quelques élèves, leur classe et leur professeur principal après l’import.
+6. Dans **Accueil**, dépliez les étapes puis **Direction · Importer depuis PRONOTE et préparer les classes**. Collez les colonnes Nom, Prénom, Classe et PP avec leurs en-têtes ou sélectionnez un CSV. Contrôlez l’aperçu, les homonymes et les effectifs. L’import initial exige une base vide et la confirmation des contrôles d’accès.
+7. Si la liste est déjà dans **Base élèves**, ajoutez uniquement les classes manquantes. Contrôlez **Classes** avant d’ouvrir le formulaire aux enseignants. Pour l’import standard de Grist, utilisez les correspondances ci-dessous.
 
 | Colonne d’origine | Champ de destination |
 | --- | --- |
@@ -67,13 +71,13 @@ Pour retirer un accès, supprimez l’invitation et l’habilitation, puis véri
 | 01 Piloter | Repérer les situations prioritaires et les retards |
 | 02 Préparer | Construire l’ordre du jour et vérifier les réexamens |
 | 03 Conduire | Créer une séance, renseigner la date et les présences, saisir les décisions |
-| 04 Agir | Attribuer les tâches et suivre leurs échéances |
+| 04 Agir | Attribuer les tâches, suivre les échéances et communiquer avec les PP |
 | 05 Suivre | Relire le parcours de l’élève et les effets des mesures |
 | 06 Évaluer | Préparer et archiver le bilan annuel |
 
 ### Enregistrer et clôturer
 
-Dans **03 Conduire**, choisissez la séance et cliquez sur **Démarrer**. Sans statut, **Enregistrer le brouillon** conserve la saisie. Un brouillon reste à compléter avant la clôture.
+Dans **03 Conduire**, choisissez la séance et cliquez sur **Démarrer**. Attendez la confirmation de sauvegarde du brouillon avant de changer de fiche. En cas de conflit, conservez votre texte et rechargez la fiche avant de reprendre. Enregistrez la décision ou abandonnez explicitement le brouillon avant de clôturer.
 
 À l’étape **2 · Décider**, le champ en gras **Décision prise** fournit la mesure reprise dans le courriel au professeur principal (PP). Gardez les observations internes dans le bilan. Une tâche est facultative. Pour en créer une, renseignez la description, le responsable et l’échéance.
 
@@ -81,20 +85,19 @@ Choisissez un statut par fiche. Pour un suivi actif, une date de réexamen vide 
 
 ### Préparer le retour au PP
 
-Dans la synthèse par classe, choisissez la séance clôturée et la classe. Vérifiez les élèves sélectionnés et relisez chaque mesure. Utilisez **Préparer le fichier Thunderbird (.eml)** si ce canal est autorisé par votre établissement. Ouvrez le fichier, saisissez l’adresse professionnelle du seul destinataire concerné et contrôlez le contenu avant envoi. VIGIE n’envoie aucun courriel automatiquement.
+1. Ouvrez **04 Agir → Communiquer avec les PP**, ou **Préparer les courriels aux PP** depuis l’accueil ou une séance clôturée.
+2. Dans **Document**, vérifiez la séance proposée puis sélectionnez la classe. Pour une remise en main propre, choisissez **Fiche papier · suivis en cours**.
+3. Vérifiez le PP et la classe, surtout après un changement d’affectation. Cochez les mesures utiles, relisez le texte et confirmez la vérification. La fiche de suivi interne reste dans Grist.
+4. Cliquez sur **Préparer le fichier Thunderbird (.eml)** ou **Télécharger les brouillons relus (.zip)**. Décompressez l’archive si nécessaire. Dans Thunderbird, utilisez au besoin **Modifier comme un nouveau message**. Renseignez l’adresse professionnelle du seul PP concerné. Aucun envoi automatique.
+5. Utilisez uniquement un canal autorisé par votre établissement et supprimez les copies locales après usage.
 
 ## Mettre à jour un document existant
 
-Une nouvelle release ne modifie pas les documents déjà importés. Sauvegardez votre document complet dans un emplacement privé avant toute intervention. Conservez l’original jusqu’à la fin des vérifications.
+**Déjà utilisateur de VIGIE ?** L’import crée un nouveau document. Il ne met pas à jour votre base. Faites une sauvegarde complète, conservez vos données dans votre espace privé et testez sur une copie. La 5.5 ajoute des tables, des colonnes et des règles d’accès. Remplacer uniquement les composants laisserait votre document incomplet.
 
-**Depuis la 5.0.0**, vous pouvez reprendre uniquement le formulaire sur une copie de votre document. Aucune nouvelle colonne n’est requise.
+La version 5.5 introduit **Classes** et **Brouillons**, ainsi que les champs **Journal**, **Revision** et **PhotoPP** dans Suivis, **Parcours** dans Echanges et **Cloture** dans Cellules. Aucun script de migration automatique n’est fourni. Comparez les effectifs, les décisions et les actions, puis vérifiez les droits sur les tables brutes avant toute bascule. Les anciennes séances sans instantané demandent une vérification manuelle de la classe et du PP.
 
-1. Sur la copie, ouvrez **Enseignants · Mes échanges**, puis le menu **⋯ → Ouvrir la configuration** de la vue.
-2. Remplacez le contenu des onglets HTML et JavaScript par les sources [HTML](vigie-5.0/widgets/enseignants/widget.html) et [JavaScript](vigie-5.0/widgets/enseignants/widget.js) de la version Installation. Copiez le contenu brut de chaque fichier.
-3. Sélectionnez **Preview**, vérifiez le titre et les trois étapes, puis **Enregistrer**. Rechargez la page.
-4. Vérifiez les échanges existants et les habilitations. Faites les essais de transmission sur une copie fictive. Ce remplacement ciblé actualise seulement le formulaire.
-
-**Depuis une version antérieure**, le modèle vierge ne transfère pas automatiquement les élèves, les historiques ou les droits. Préparez une migration sur copie, comparez les effectifs et les décisions, puis testez les accès avant de basculer.
+Les tests locaux couvrent le parcours enseignant et GPDS, les brouillons, la clôture et deux courriels fictifs sans destinataire. Les contrôles d’accès et de concurrence ont été simulés. Vérifiez-les avec des comptes distincts et ouvrez les fichiers dans votre messagerie avant tout usage réel.
 
 ## Dépannage
 
@@ -103,12 +106,14 @@ Une nouvelle release ne modifie pas les documents déjà importés. Sauvegardez 
 | Le guide affiche du code | Utilisez le [guide en ligne](https://julientexier86.github.io/repertoire-projets/vigie/). |
 | Le dépôt du signalement échoue | Vérifiez les champs obligatoires, l’adresse du compte connecté et son habilitation. Avant de recommencer, recherchez la demande dans le fil. |
 | La demande manque à l’ordre du jour | Vérifiez le rattachement dans le GPDS et l’intégration à la bonne séance. |
-| La clôture est bloquée | Recherchez les brouillons sans statut, les doublons et les dates antérieures à la séance. |
+| La clôture est bloquée | Recherchez les brouillons en attente, les mesures manquantes, les doublons et les dates antérieures à la séance. |
 | La synthèse reprend la réunion précédente | Vérifiez la clôture, actualisez la synthèse et contrôlez la séance sélectionnée. |
 
 ## Sources et versions
 
-Les [dix modules intégrés](vigie-5.0/widgets) couvrent l’accueil, le mode d’emploi, les signalements, la fiche élève, les échéances, le compte rendu, la synthèse par classe, le bilan, les enseignants et le GPDS. Le dossier `vigie-5.0` regroupe les sources de la branche 5.0.x. Les fichiers de la release sont accompagnés de leurs [empreintes SHA-256](vigie-5.0/SHA256SUMS.txt).
+Les raccourcis des modèles publics ouvrent un volet dans votre document. Aucune adresse de document d’établissement n’est intégrée. Le modèle Découverte conserve un repère visuel pour identifier les données fictives.
+
+Les [dix modules intégrés](vigie-5.5/widgets) couvrent l’accueil, le mode d’emploi, les signalements, la fiche élève, les échéances, le compte rendu, la synthèse par classe, le bilan, les enseignants et le GPDS. Le dossier `vigie-5.5` regroupe les sources de la version 5.5.0. Les fichiers de la release sont accompagnés de leurs [empreintes SHA-256](vigie-5.5/SHA256SUMS.txt).
 
 [Journal des modifications](CHANGELOG.md) · [Toutes les versions](https://github.com/julientexier86/cellule-de-veille-grist/releases) · [Contribuer](CONTRIBUTING.md)
 

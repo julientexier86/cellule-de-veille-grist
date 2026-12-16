@@ -1,38 +1,30 @@
-# Guide d'utilisation
+# Utiliser VIGIE 5.5.0
 
-Ce guide complète le [README](../README.md). Il décrit un déroulé type d'une séance de cellule de veille avec le modèle.
+[Guide illustré des étapes et fiche de séance](VIGIE-Guide.pdf) · [Notice enseignant](formulaire-enseignant.md)
 
-## Avant la séance (J-3 à J-1)
+## Les six espaces de l’accueil
 
-1. Page **« 3 · Ordre du jour »** : liste des élèves à examiner. La colonne « Raison » indique pourquoi chaque élève figure à l'ordre du jour : nouveau signalement, réexamen prévu, en veille sans date de réexamen.
-2. Page **« 2 · Tableau de bord »** : six indicateurs (élèves en veille, élèves à examiner, veilles trop longues, actions en retard, part des décisions réalisées, délai moyen avant levée), trois listes « à traiter » et trois graphiques.
-3. Page **« Échéances à imprimer »** : choisir l'horizon (7, 14, 30 ou 60 jours) et imprimer pour la réunion.
-4. Pour une [demande enseignante](formulaire-enseignant.md), vérifiez le rattachement dans **Cellule · GPDS** puis enregistrez. Ouvrez **4 · Signalements** et intégrez le dossier à la séance choisie.
-5. Pour informer les professeurs principaux, ouvrir **« Synthèse par classe »**, décocher les élèves à ne pas faire figurer, relire les textes puis imprimer (remise en main propre).
+| Espace | Usage |
+| --- | --- |
+| 01 Piloter | Repérer les situations prioritaires et les retards |
+| 02 Préparer | Construire l’ordre du jour et vérifier les réexamens |
+| 03 Conduire | Créer une séance, renseigner la date et les présences, saisir les décisions |
+| 04 Agir | Attribuer les tâches, suivre les échéances et communiquer avec les PP |
+| 05 Suivre | Relire le parcours de l’élève et les effets des mesures |
+| 06 Évaluer | Préparer et archiver le bilan annuel |
 
-## Pendant la séance
+### Enregistrer et clôturer
 
-Page **« 1 · Saisie en séance »**.
+Dans **03 Conduire**, choisissez la séance et cliquez sur **Démarrer**. Attendez la confirmation de sauvegarde du brouillon avant de changer de fiche. En cas de conflit, conservez votre texte et rechargez la fiche avant de reprendre. Enregistrez la décision ou abandonnez explicitement le brouillon avant de clôturer.
 
-1. « Nouvelle cellule » : date, niveaux, présents, excusés.
-2. Clic sur un élève de la liste (triée par priorité).
-3. Étape **1 · Faire le bilan** : renseigner si la décision précédente a été réalisée, le bilan, les motifs et les observations.
-4. Étape **2 · Décider** : statut, objectif, action, responsable, **date de réexamen** (obligatoire sauf levée de veille), critère de levée.
-5. Étape **3 · Organiser** : contact avec la famille, accompagnement en place, signalement d'absentéisme, actions à engager.
-6. « Enregistrer et passer au suivant ».
+À l’étape **2 · Décider**, le champ en gras **Décision prise** fournit la mesure reprise dans le courriel au professeur principal (PP). Gardez les observations internes dans le bilan. Une tâche est facultative. Pour en créer une, renseignez la description, le responsable et l’échéance.
 
-Le message d'erreur affiché en bas de la fiche indique ce qui manque (statut, date de réexamen).
+Choisissez un statut par fiche. Pour un suivi actif, une date de réexamen vide signifie « à la prochaine cellule ». Si vous précisez une date, elle doit être égale ou postérieure à la séance. Vérifiez le compteur, enregistrez la dernière fiche, cliquez sur **Clôturer** et attendez la mention **Clôturée**.
 
-## Après la séance
+### Préparer le retour au PP
 
-- **« 5 · Compte rendu de séance »** : bloc « Version imprimable » ; choisir la séance ; imprimer ou enregistrer en PDF.
-- Diffuser le compte rendu **sans** la case « Inclure les observations » cochée.
-- Le tableau de bord se met à jour seul.
-
-## Entretien avec une famille ou conseil de classe
-
-Page **« Fiche élève »** : rechercher l'élève (nom, prénom ou classe) ; l'historique complet s'affiche ; imprimer si besoin. Les champs confidentiels sont exclus par défaut ; cocher la case pour les inclure dans un document destiné à un usage interne strict.
-
-## Fin d'année
-
-Voir [changement-annee.md](changement-annee.md).
+1. Ouvrez **04 Agir → Communiquer avec les PP**, ou **Préparer les courriels aux PP** depuis l’accueil ou une séance clôturée.
+2. Dans **Document**, vérifiez la séance proposée puis sélectionnez la classe. Pour une remise en main propre, choisissez **Fiche papier · suivis en cours**.
+3. Vérifiez le PP et la classe, surtout après un changement d’affectation. Cochez les mesures utiles, relisez le texte et confirmez la vérification. La fiche de suivi interne reste dans Grist.
+4. Cliquez sur **Préparer le fichier Thunderbird (.eml)** ou **Télécharger les brouillons relus (.zip)**. Décompressez l’archive si nécessaire. Dans Thunderbird, utilisez au besoin **Modifier comme un nouveau message**. Renseignez l’adresse professionnelle du seul PP concerné. Aucun envoi automatique.
+5. Utilisez uniquement un canal autorisé par votre établissement et supprimez les copies locales après usage.
