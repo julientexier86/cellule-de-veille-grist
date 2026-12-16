@@ -1,39 +1,33 @@
-# Modifier et publier le formulaire destiné aux enseignants
+# Signaler une situation à la Cellule de veille
 
-Le formulaire alimente la table **Signalements**. Colonnes : `Date_signalement`, `Eleve` (référence vers la table Eleves), `Signale_par` (référence vers Personnels), `Motifs` (liste de choix multiples), `Description`, `Statut`.
+Utilisez le lien privé fourni par votre établissement et connectez-vous avec votre compte professionnel. Si la situation est urgente, contactez directement la direction. Les demandes sont lues en différé.
 
-> Les intitulés des boutons de l'éditeur de formulaire peuvent varier selon la version de Grist. En cas de doute, consulter la documentation officielle de Grist sur les formulaires.
+## Déposer une demande
 
-## Modifier les questions
+Ouvrez **Enseignants · Mes échanges**. Vérifiez d’abord si une demande existe déjà pour cette situation. Dans ce cas, utilisez **Donner des nouvelles** sous la demande.
 
-1. Ouvrir la page « Formulaire de signalement (enseignants) » (sous « 4 · Signalements »).
-2. Passer en mode édition du formulaire.
-3. **Changer un intitulé, le titre ou le texte d'introduction** : cliquer sur le texte et le réécrire.
-4. **Réordonner** les champs en les faisant glisser.
-5. **Ajouter un champ** : s'il correspond à une colonne existante de la table Signalements, l'ajouter depuis la liste des colonnes disponibles dans l'éditeur. S'il n'existe pas, **créer d'abord la colonne** dans la table Signalements puis l'ajouter au formulaire.
-6. **Retirer un champ** du formulaire : la colonne reste dans la table.
-7. **Rendre un champ obligatoire** : sélectionner le champ et activer l'option correspondante.
-8. **Modifier les choix** des motifs ou du statut : modifier les choix de la colonne dans la table Signalements. Ne pas renommer un choix déjà utilisé sans mettre à jour les lignes existantes.
-9. Le message affiché après l'envoi se règle dans les paramètres du formulaire.
+1. **Qui est concerné ?** Saisissez le nom et le prénom de l’élève, sa classe et l’adresse professionnelle correspondant à votre compte Grist.
+2. **Qu’avez-vous observé ?** Décrivez des faits précis, leur fréquence et leur durée. Vous pouvez choisir un motif principal. Évitez les diagnostics et les détails médicaux, sociaux ou familiaux.
+3. **Quelle suite souhaitez-vous ?** Les aides essayées, leurs effets et vos attentes sont facultatifs.
+4. Cliquez sur **Relire et transmettre à la Cellule de veille**. Relisez le nom, la classe et le texte. Choisissez **Annuler** pour corriger ou **OK** pour transmettre.
+5. Vérifiez que la demande apparaît dans vos échanges. Le texte initial est conservé. Pour le compléter, ajoutez un message au fil.
 
-## Publier et diffuser
+### Exemple fictif
 
-1. Utiliser le bouton de **publication** du formulaire. Seul un **propriétaire** du document peut le faire.
-2. Copier le lien et le diffuser au personnel par la messagerie professionnelle ou l'ENT.
-3. Pour retirer l'accès : **dépublier**.
-4. Après chaque modification importante, **tester** : ouvrir le lien en navigation privée, envoyer un signalement de test, puis supprimer la ligne de test dans la table Signalements.
+> Depuis trois semaines, quatre travaux ne sont pas rendus. La liste de tâches a aidé la première semaine. Pourrions-nous organiser un point avec le professeur principal ?
 
-## Confidentialité : attention à la liste des élèves
+## Lire une réponse et poursuivre le suivi
 
-Le champ « Élève » est une liste de choix construite à partir de la table Eleves. **Sur un formulaire publié, toute personne disposant du lien peut potentiellement voir cette liste.**
+Cliquez sur **Actualiser les échanges**, puis repérez la demande par son numéro. Ouvrez **Donner des nouvelles**, rédigez votre complément, cochez la case de relecture et choisissez **Ajouter au fil dans Grist**. Aucun courriel ne part automatiquement.
 
-Deux précautions :
+Si une erreur apparaît après la validation, conservez votre texte et vérifiez la liste avant de recommencer pour éviter un doublon.
 
-- ne diffuser le lien qu'au personnel, jamais sur un site ou un réseau social ;
-- ou **remplacer** le champ par une zone de texte « Nom et classe de l'élève » : créer une colonne Texte dans Signalements, l'ajouter au formulaire, retirer le champ « Élève ». La personne qui anime la séance rapproche ensuite le signalement de la fiche de l'élève.
+## Pour la cellule
 
-Cette seconde option est recommandée si l'établissement souhaite une diffusion large du lien.
+La demande arrive dans **Cellule · GPDS**. Vérifiez l’élève et sa classe, choisissez un référent et une échéance, puis enregistrez. Gardez les notes internes séparées du retour destiné à l’enseignant. Ouvrez **4 · Signalements** pour intégrer le dossier à la séance choisie. Le dépôt seul ne l’inscrit pas à l’ordre du jour.
 
-## Ce qui se passe ensuite
+## Pour la direction
 
-Les signalements arrivent avec le statut « Nouveau ». Ils apparaissent à l'ordre du jour (raison « Nouveau signalement ») et passent au statut « Traité » lorsque le suivi de l'élève est enregistré dans la page de saisie.
+Le formulaire est intégré au document privé. Configurez les [habilitations et les essais de confidentialité](../README.md#accès-et-confidentialité) avant de transmettre le lien. Si l’enseignant ne voit pas la page ou si le dépôt échoue, vérifiez l’adresse exacte, le rôle, la mention « OK » et l’invitation Grist.
+
+[Retour au guide interactif](https://julientexier86.github.io/repertoire-projets/vigie/)

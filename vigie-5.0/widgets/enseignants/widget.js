@@ -1,3 +1,6 @@
+const styleCve=document.createElement('style');
+styleCve.textContent=`.cve{padding:clamp(14px,3vw,30px)}.cve fieldset{margin:18px 0;border:0;border-top:1px solid #c9dfe0;padding:12px 0 0;min-width:0}.cve legend{font-weight:750;color:#075b59;font-size:18px;padding:0 12px 0 0}.cve input,.cve textarea,.cve select{font-weight:400;background:#f8fbfc}.cve input:focus,.cve textarea:focus{background:white}.cve .intro p{margin:5px 0}.cve button{margin-top:16px}.cve small{display:block;font-size:14px}.cve .grid label{margin-bottom:0}.cve textarea{resize:vertical}.cve aside{margin:16px 0;border-radius:6px}`;
+document.head.appendChild(styleCve);
 const mode='teacher',demo=false,$=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const today=()=>Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}))/1000;
@@ -21,7 +24,7 @@ function lockDraft(form){
 }
 
 $('demo').hidden=!demo;
-$('title').textContent=mode==='teacher'?'Mes échanges avec la cellule':'Cellule de veille · GPDS';
+$('title').textContent=mode==='teacher'?'Signaler une situation à la Cellule de veille':'Cellule de veille · GPDS';
 grist.ready({requiredAccess:'full'});
 let threads=new Map();
 function transcript(x){
@@ -31,7 +34,20 @@ function transcript(x){
 }
 function card(x){return '<small>Demande n° '+x.id+' · '+date(x.Date_depot)+'</small><h2>'+esc(x.Eleve)+' · '+esc(x.Classe)+'</h2><p>'+esc(x.Message)+'</p><strong>'+esc(x.Etat||'Reçu')+'</strong>'+(x.Retour?'<p>Retour pédagogique<br>'+esc(x.Retour)+'</p>':'')}
 function teacher(rows){
- return '<section><h2>Signaler une difficulté ou donner des nouvelles</h2>Utilisez l’adresse de votre compte Grist. Décrivez des faits observés en classe et les aides déjà essayées. Écartez les détails médicaux, familiaux ou sociaux.<form id="depot"><label>Adresse professionnelle<input required type="email" id="mail" maxlength="160" autocomplete="off"></label><div class="grid"><label>Classe<input required id="classe" maxlength="16" placeholder="6A"></label><label>Nom et prénom de l’élève<input required id="eleve" maxlength="120"></label></div><label>Observation ou bilan de la mesure<textarea required rows="4" maxlength="1200" id="message"></textarea></label><small>Pour compléter une demande, utilisez « Donner des nouvelles » sous celle-ci. Après dépôt, le message reste dans Grist et vous ne pouvez plus le modifier.</small><button>Déposer dans Grist</button></form></section><h2>Échanges accessibles · '+rows.length+'</h2>'+(rows.map(x=>'<article>'+card(x)+transcript(x)+'</article>').join('')||'<p>Aucun échange à afficher.</p>')
+ return `<section class="cve"><div class="intro"><strong>Nouvelle demande</strong><p>Un signalement par élève. Pour compléter une demande, utilisez « Donner des nouvelles » dans vos échanges ci-dessous.</p></div>
+<form id="depot" autocomplete="off">
+<fieldset><legend>1 · Qui est concerné ?</legend><div class="grid"><label>Nom et prénom de l’élève<input required id="eleve" maxlength="120" placeholder="Nom puis prénom"></label><label>Classe<input required id="classe" maxlength="16" placeholder="Ex. 6A"></label></div>
+<label>Votre adresse professionnelle<input required type="email" id="mail" maxlength="160" placeholder="Adresse du compte Grist habilité"></label></fieldset>
+<fieldset><legend>2 · Qu’avez-vous observé ?</legend>
+<label>Motif principal<select id="motif"><option value="">Choisir un motif (facultatif)</option><option>Apprentissages</option><option>Assiduité ou retards</option><option>Engagement dans le travail</option><option>Relations avec les autres</option><option>Comportement</option><option>Autre difficulté scolaire</option></select></label>
+<label>Faits observés<textarea required rows="3" maxlength="600" id="message" placeholder="Ex. Depuis trois semaines, quatre travaux ne sont pas rendus, malgré deux rappels."></textarea></label>
+<small>Précisez depuis quand et à quelle fréquence. Restez factuel. Évitez les diagnostics et les détails médicaux, sociaux ou familiaux.</small></fieldset>
+<fieldset><legend>3 · Quelle suite souhaitez-vous ?</legend>
+<label>Aides déjà essayées et effets (facultatif)<textarea id="aides" maxlength="220" rows="2" placeholder="Ex. Une liste de tâches a aidé pendant la première semaine."></textarea></label>
+<label>Attente pour la cellule (facultatif)<textarea id="attente" maxlength="180" rows="2" placeholder="Ex. Pourrions-nous coordonner le suivi avec le PP ?"></textarea></label></fieldset>
+<aside>En cas d’urgence, contactez directement la direction. Le formulaire est lu en différé.</aside>
+<small>La cellule reçoit votre demande dans Grist. Elle vérifie le dossier avant de l’inscrire à une séance. Vous pourrez compléter le message après dépôt, sans modifier l’original.</small>
+<button type="submit">Relire et transmettre à la Cellule de veille</button></form></section>`+'<h2>Échanges accessibles · '+rows.length+'</h2>'+(rows.map(x=>'<article>'+card(x)+transcript(x)+'</article>').join('')||'<p>Aucun échange à afficher.</p>')
 }
 function team(rows,cases,pupils,staff){
  const attached=new Map(cases.map(c=>[c.Echange,c]));
@@ -42,7 +58,7 @@ function team(rows,cases,pupils,staff){
   const c=attached.get(x.id),i=x.id;
   const missing=c&&!c.Echeance&&c.Etape!=='Terminé';
   const matches=pupils.filter(e=>key(e.Classe)===key(x.Classe));
-  return '<article>'+card(x)+(missing?'<aside>Prochain point à fixer</aside>':'')+'<small>'+esc(x.Email)+'</small>'+(c&&c.Echeance&&c.Echeance<today()&&c.Etape!=='Terminé'?'<aside>Échéance dépassée · '+date(c.Echeance)+'</aside>':'')+'<details><summary>'+(c?'Suivi interne · '+esc(c.Etape)+(c.Etape==='Terminé'?'':' · '+date(c.Echeance)):'Vérifier et rattacher')+'</summary><form data-case="'+i+'">'+(c?'<p>'+esc(pupils.find(p=>p.id===c.Eleve)?.Identite||'Dossier '+c.Eleve)+'</p>':'<label>Élève de la classe indiquée<select required id="p'+i+'">'+options(matches,p=>p.Identite||p.Nom2+' '+p.Prenom2)+'</select></label>'+(matches.length?'':'<p>Aucune correspondance. Vérifiez la classe avant tout rattachement.</p>'))+'<div class="grid"><label>Référent<select required id="r'+i+'">'+options(staff.filter(p=>p.Actif!==false&&p.Actif!==0),p=>p.Nom,c?.Referent)+'</select></label><label>Prochain point<input type="date" id="d'+i+'" '+(c?.Etape==='Terminé'?'disabled':'required')+' value="'+iso(c?.Echeance)+'"></label></div><label>Note interne · cellule et direction uniquement<textarea rows="3" maxlength="1600" id="n'+i+'">'+esc(c?.Note)+'</textarea></label>'+(c?'<label><input type="checkbox" id="end'+i+'" '+(c.Etape==='Terminé'?'checked':'')+'> Suivi GPDS terminé</label>':'<small>La première validation crée également une ligne dans Signalements pour préparer la CVE.</small>')+'<button>Enregistrer le suivi interne</button></form></details>'+transcript(x)+'</article>'
+  return '<article>'+card(x)+(missing?'<aside>Prochain point à fixer</aside>':'')+'<small>'+esc(x.Email)+'</small>'+(c&&c.Echeance&&c.Echeance<today()&&c.Etape!=='Terminé'?'<aside>Échéance dépassée · '+date(c.Echeance)+'</aside>':'')+'<details><summary>'+(c?'Suivi interne · '+esc(c.Etape)+(c.Etape==='Terminé'?'':' · '+date(c.Echeance)):'Vérifier et rattacher')+'</summary><form data-case="'+i+'">'+(c?'<p>'+esc(pupils.find(p=>p.id===c.Eleve)?.Identite||'Dossier '+c.Eleve)+'</p>':'<label>Élève de la classe indiquée<select required id="p'+i+'">'+options(matches,p=>p.Identite||p.Nom2+' '+p.Prenom2)+'</select></label>'+(matches.length?'':'<p>Aucune correspondance. Vérifiez la classe avant tout rattachement.</p>'))+'<div class="grid"><label>Référent<select required id="r'+i+'">'+options(staff.filter(p=>p.Actif!==false&&p.Actif!==0),p=>p.Nom,c?.Referent)+'</select></label><label>Prochain point<input type="date" id="d'+i+'" '+(c?.Etape==='Terminé'?'disabled':'required')+' value="'+iso(c?.Echeance)+'"></label></div><label>Note interne · cellule et direction uniquement<textarea rows="3" maxlength="1600" id="n'+i+'">'+esc(c?.Note)+'</textarea></label>'+(c?'<label><input type="checkbox" id="end'+i+'" '+(c.Etape==='Terminé'?'checked':'')+'> Suivi GPDS terminé</label>':'<small>La première validation crée également une ligne dans Signalements pour préparer la Cellule de veille.</small>')+'<button>Enregistrer le suivi interne</button></form></details>'+transcript(x)+'</article>'
  }).join('')+(!rows.length?'<p>Aucune demande pour le moment.</p>':'')
 }
 async function load5(){
@@ -76,9 +92,9 @@ async function load5(){
    try{
     let ops=[],claim=null,edit=null;
     if(f.id==='depot'){
-     const x={Etat:'',Retour:'',Email:text('mail'),Classe:text('classe'),Eleve:text('eleve'),Message:text('message'),Date_depot:today()};
-     if(!x.Classe||!x.Eleve||!x.Message||!x.Email)throw Error('missing');
-     if(!confirm('Déposer cette demande pour '+x.Eleve+' en '+x.Classe+' dans Grist ?'))return;
+     const x={Etat:'',Retour:'',Email:text('mail'),Classe:text('classe'),Eleve:text('eleve'),Message:[text('motif')?'Motif · '+text('motif'):'',text('message'),text('aides')?'Aides et effets · '+text('aides'):'',text('attente')?'Attente · '+text('attente'):''].filter(Boolean).join('\n\n'),Date_depot:today()};
+     if(!x.Classe||!x.Eleve||!text('message')||!x.Email)throw Error('missing');
+     if(!confirm('Transmettre à la Cellule de veille ?\n\n'+x.Eleve+' · '+x.Classe+'\n'+x.Email+'\n\n'+x.Message+'\n\nOK pour transmettre. Annuler pour corriger.'))return;
      ops=[['AddRecord','Echanges',null,x]]
     }else{
      const x=rows.find(r=>r.id===i),old=cases.find(r=>r.Echange===i);
@@ -135,7 +151,7 @@ async function load5(){
      if((await fetch5('Echanges')).find(r=>r.id===i)?.Etat!==claim.Etape)throw Error('sync');
      if(linked.length!==1||outcome?.retValues?.[0]?.action==='NONE'||Object.keys(claim).some(k=>linked[0][k]!==claim[k]))throw Error('stale')
     }
-    dirty=false;$('body').innerHTML='Enregistrement effectué. Actualisation…';$('msg').textContent='Enregistré dans Grist. Aucun courriel envoyé.';await load5()
+    dirty=false;$('body').innerHTML='Enregistrement effectué. Actualisation…';$('msg').textContent=f.id==='depot'?'Signalement transmis à la cellule. Retrouvez-le dans vos échanges.':'Enregistré dans Grist. Aucun courriel envoyé.';await load5()
    }catch(e){$('msg').textContent=e.message==='staff'?'Le référent a changé ou n’est plus actif. Vérifiez la liste des personnels.':e.message==='pupil'?'L’identité ou la classe a changé. Vérifiez le dossier de l’élève avant de reprendre.':e.message==='link'?'Rattachement incohérent. Vérifiez les lignes de Signalements et du GPDS avant de poursuivre.':e.message==='sync'?'Suivi interne enregistré. Statut enseignant à vérifier. Actualisez le dossier puis enregistrez à nouveau le suivi si nécessaire.':e.message==='stale'?'Un autre enregistrement a été détecté. Conservez votre texte, puis rechargez pour vérifier le dossier avant de poursuivre.':e.message==='missing'?'Complétez les champs et vérifiez la classe.':'Enregistrement impossible. Vérifiez votre adresse, votre habilitation et la connexion.'}
    finally{pending.forEach(el=>el.disabled=false);busy=false;button.disabled=false;$('msg').scrollIntoView?.()}
   }

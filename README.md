@@ -1,79 +1,115 @@
-# VIGIE 5.0 · Cellule de veille
+# VIGIE 5.0.1 · Cellule de veille
 
-**Un modèle Grist pour préparer les réunions, consigner les décisions et suivre les actions engagées pour chaque élève.** Conçu au collège Jean Jaurès de Gençay, dans l’académie de Poitiers.
+VIGIE aide les collèges à recueillir les observations des enseignants, préparer les réunions de la Cellule de veille et suivre les décisions prises pour chaque élève. Il fonctionne dans Grist. Les dix modules sont intégrés aux fichiers proposés ici.
 
-**[Ouvrir le guide interactif de VIGIE](https://julientexier86.github.io/repertoire-projets/vigie/)**
+**[Ouvrir le guide interactif](https://julientexier86.github.io/repertoire-projets/vigie/)** · [Consulter la release 5.0.1](https://github.com/julientexier86/cellule-de-veille-grist/releases/tag/v5.0.1)
 
-Vous débutez ? Cliquez sur le lien ci-dessus, puis choisissez « J’installe VIGIE », « Je rejoins l’équipe » ou « Je suis en réunion ». Le guide s’ouvre dans votre navigateur, sans téléchargement ni compte GitHub.
+## Par où commencer ?
 
-[**Télécharger le modèle vierge (.grist)**](https://github.com/julientexier86/cellule-de-veille-grist/raw/refs/heads/main/modele/VIGIE-5.0-Installation.grist) · [Essayer avec six élèves fictifs](https://github.com/julientexier86/cellule-de-veille-grist/raw/refs/heads/main/modele/VIGIE-5.0-Decouverte.grist) · [Essayer avec six élèves fictifs](https://github.com/julientexier86/cellule-de-veille-grist/raw/refs/heads/main/modele/VIGIE-5.0-Decouverte.grist) · [Voir les dix widgets](vigie-5.0/widgets)
+| Votre besoin | Ressource |
+| --- | --- |
+| Découvrir VIGIE avec six élèves fictifs | [Télécharger Découverte](https://github.com/julientexier86/cellule-de-veille-grist/releases/download/v5.0.1/VIGIE-5.0.1-Decouverte.grist) |
+| Installer VIGIE dans votre établissement | [Télécharger le modèle vierge (.grist)](https://github.com/julientexier86/cellule-de-veille-grist/releases/download/v5.0.1/VIGIE-5.0.1-Installation.grist) |
+| Signaler une situation ou lire une réponse | [Mode d’emploi enseignant](docs/formulaire-enseignant.md) |
+| Préparer la liste des élèves | [Gabarit Excel](modele/gabarit-import-eleves.xlsx) |
+| Imprimer le guide ou préparer une réunion | [Guide complet · 14 pages](docs/VIGIE-Guide.pdf) · [Fiche de séance · 1 page](docs/VIGIE-Fiche-seance.pdf) |
 
-> **Confidentialité**  
-> Le dépôt est public. Travaillez dans un espace Grist privé. Ne déposez jamais ici de copie renseignée, d’export nominatif ou de capture contenant des données d’élèves, y compris dans un signalement de problème.
+**Vous rejoignez une équipe déjà équipée ?** Demandez à la direction le lien privé du collège. Vous n’avez aucun fichier à importer. Le dépôt GitHub est public et ne reçoit aucun signalement.
 
-## Documents à imprimer
+## Ce qui change dans la version 5.0.1
 
-- [**Guide complet • PDF, 14 pages**](docs/VIGIE-Guide.pdf) — Installer VIGIE, importer les élèves, conduire une séance et préparer le bilan annuel.
-- [**Fiche de séance • PDF, 1 page**](docs/VIGIE-Fiche-seance.pdf) — Imprimer les vérifications à faire avant, pendant et après la réunion.
+Le formulaire **Signaler une situation à la Cellule de veille** guide l’enseignant en trois étapes. Il peut préciser les faits, les aides déjà tentées et la réponse attendue. Une fenêtre permet de relire la demande et de revenir à la saisie avant de confirmer. Le nom de la Cellule de veille apparaît en toutes lettres dans le formulaire.
 
-Le guide accompagne **VIGIE 5.0**. Le modèle contient déjà les six espaces de travail. Après l’import, ouvrez « VIGIE · Accueil » dans la colonne de gauche de Grist. Les exemples sont fictifs. Pour une première prise en main, suivez l’exercice de la page 6.
+## Première installation
 
-## Que contient le modèle du 16 décembre 2026 ?
+1. Téléchargez **Découverte**. Connectez-vous à [Grist](https://grist.numerique.gouv.fr/) puis ouvrez un espace privé.
+2. Cliquez sur **Importer un fichier** et sélectionnez le fichier portant l’extension `.grist`. Ouvrez **Accueil**, puis **03 Conduire** pour parcourir la séance fictive. Le guide propose un exercice à la page 6.
+3. Testez les accès décrits ci-dessous. Les adresses de démonstration sont fictives. Utilisez des comptes de test distincts.
+4. Importez séparément **Installation** dans un espace privé. Ce modèle contient les réglages de départ, six motifs et sept fonctions génériques. Les tables des élèves, suivis, séances, actions, habilitations et échanges sont vides.
+5. Dans **Paramètres et référentiels**, vérifiez l’année scolaire et les seuils d’alerte. Adaptez **Personnels** et configurez les accès du nouveau document.
+6. Dans **Base élèves**, importez une extraction autorisée. Associez les colonnes aux champs existants et contrôlez l’aperçu avant validation. Vérifiez quelques élèves, leur classe et leur professeur principal après l’import.
 
-Le fichier ne contient aucun élève, signalement, suivi, action, compte rendu de séance, bilan annuel, historique de saisie ou pièce jointe. Les six motifs de repérage, les sept fonctions génériques, les paramètres et la ligne des indicateurs sont déjà en place.
-
-Les pages **Direction · Habilitations**, **Cellule · GPDS** et **Enseignants · Mes échanges** sont intégrées. Dans Découverte, testez les accès de chaque profil avec des comptes distincts avant tout partage. La direction renseigne le compte Grist exact et le rôle puis vérifie la mention « OK ». L’invitation Grist est une étape séparée. Vérifiez aussi les tables sources et les droits hérités.
-
-**Vous utilisez déjà VIGIE ?** Conservez une sauvegarde privée. Importer le modèle crée un nouveau document vide. La migration des données et des droits reste à effectuer sur une copie. [Retrouver la version 4.1](https://github.com/julientexier86/cellule-de-veille-grist/releases/tag/v4.1.0).
-
-## Première utilisation
-
-1. **Importez** le fichier `VIGIE-5.0-Installation.grist` dans un espace privé. Conservez un exemplaire vierge pour pouvoir recommencer.
-2. **Vérifiez les accès** avec des comptes de test. Contrôlez les informations que chaque profil peut consulter et modifier, ainsi que les autorisations demandées par les widgets.
-3. **Adaptez les réglages** dans « Paramètres et référentiels ». Le modèle propose l’année 2026–2027, une alerte 14 jours avant le réexamen et un seuil de 60 jours pour une veille prolongée. Dans « Personnels », adaptez les fonctions à votre équipe.
-4. **Testez une séance** avec un élève fictif dans « Base élèves ». Suivez le parcours ci-dessous et vérifiez le compte rendu et les échéances avant tout import réel.
-
-Pour importer une liste dans « Base élèves », associez les colonnes du fichier aux champs existants. Vérifiez le résultat sur quelques lignes avant de valider l’ensemble.
-
-| Colonne du fichier | Champ Grist |
+| Colonne d’origine | Champ de destination |
 | --- | --- |
 | Nom | `Nom2` |
 | Prénom | `Prenom2` |
 | Classe | `Classe` |
 | Professeur principal | `Prof_principal` |
-| Date de naissance, si nécessaire | `Naissance` |
-| Sexe, si nécessaire | `Sexe` |
+| Date de naissance et sexe, uniquement si nécessaires | `Naissance` et `Sexe` |
 
-## Conduire une séance
+## Accès et confidentialité
 
-1. Dans « VIGIE · Accueil », ouvrez « 03 Conduire » puis choisissez **Nouvelle cellule**. Renseignez la date et les présences, puis démarrez la séance.
-2. Sans statut, choisissez **Enregistrer le brouillon**. Dans « 2 · Décider », le champ en gras **Décision prise** fournit la mesure du courriel au PP. Réservez les notes internes au bilan. Si elle appelle une action, créez une tâche, indiquez qui en est responsable et fixez une échéance.
-3. Choisissez un statut pour chaque fiche avant de clôturer. Sans date de réexamen, le suivi actif revient à la prochaine cellule. Vérifiez la séance et la classe avant d’ouvrir un brouillon Thunderbird. Saisissez vous-même le destinataire.
-4. À la réunion suivante, consultez les échéances et la fiche de chaque élève pour faire le point sur les actions engagées.
+Gardez le partage public désactivé. Vérifiez les droits hérités de l’espace et les invitations existantes. Réservez la propriété du document aux administrateurs autorisés.
 
-**Une séance manque au bilan annuel ?** Vérifiez sa date et sa clôture. Seules les séances datées et clôturées alimentent le bilan. Les actions sont suivies dès leur création.
+| Profil | Point d’entrée | Accès à vérifier |
+| --- | --- | --- |
+| Direction | **Direction · Habilitations** | Administration du document et des accès |
+| Groupe de prévention du décrochage scolaire (GPDS) | **Cellule · GPDS** | Traitement des demandes, suivi interne et réponses |
+| Enseignant | **Enseignants · Mes échanges** | Ses propres demandes et réponses |
+| Lecteur ou éditeur sans profil | Contrôle avec un compte distinct | Aucun dossier individuel visible |
 
-## Les dix widgets
+Dans **Direction · Habilitations**, inscrivez une seule fois l’adresse exacte du compte Grist. Sélectionnez **Enseignant** ou **GPDS** et vérifiez la mention **OK**. Invitez ensuite la personne comme éditeur du document. L’habilitation et l’invitation sont deux opérations distinctes.
 
-Les liens ouvrent les fichiers sources HTML et JavaScript de chaque widget. Pour utiliser VIGIE, commencez par importer le modèle Grist.
+Avant toute diffusion, faites un essai sur données fictives avec deux enseignants, un membre du GPDS, un éditeur sans profil et un lecteur. Vérifiez les pages, les tables sources et les impressions. Chaque enseignant doit retrouver uniquement ses échanges. Contrôlez aussi qu’une note interne reste invisible aux enseignants. Si un accès dépasse le périmètre prévu, retirez le partage et vérifiez les règles.
 
-| Besoin | Widget |
+Pour retirer un accès, supprimez l’invitation et l’habilitation, puis vérifiez les droits hérités. Ne déposez jamais de fichier renseigné, d’export nominatif ni de capture d’élève dans ce dépôt ou dans un ticket GitHub.
+
+## Du signalement à la réunion
+
+1. **Enseignant** — Ouvrez **Enseignants · Mes échanges**. Indiquez l’élève, la classe, votre adresse Grist et les faits observés. Le motif, les aides et vos attentes sont facultatifs. Cliquez sur **Relire et transmettre à la Cellule de veille**. Pour une urgence, contactez directement la direction.
+2. **Cellule** — Dans **Cellule · GPDS**, vérifiez le rattachement à l’élève et à sa classe. Choisissez un référent et une échéance. Enregistrez, puis ouvrez **4 · Signalements** pour intégrer la demande à la réunion souhaitée.
+3. **Retour à l’enseignant** — Séparez la note interne de la réponse pédagogique. L’enseignant peut consulter le fil et choisir **Donner des nouvelles** sans créer une seconde demande.
+
+## Les six espaces de l’accueil
+
+| Espace | Usage |
 | --- | --- |
-| Configurer le modèle | [Mode d’emploi](vigie-5.0/widgets/mode-d-emploi) |
-| Préparer les situations à examiner | [Intégrer les signalements](vigie-5.0/widgets/integrer-signalements) |
-| Consigner les décisions et les tâches | [VIGIE · Accueil → 03 Conduire](vigie-5.0/widgets/saisie-en-seance) |
-| Relire le parcours individuel | [Fiche élève](vigie-5.0/widgets/fiche-eleve) |
-| Examiner les situations d’une classe | [Synthèse par classe](vigie-5.0/widgets/synthese-par-classe) |
-| Préparer le compte rendu de la réunion | [Compte rendu imprimable](vigie-5.0/widgets/compte-rendu-imprimable) |
-| Lister les tâches à suivre | [Échéances à imprimer](vigie-5.0/widgets/echeances-a-imprimer) |
-| Faire le point sur l’année | [Bilan annuel](vigie-5.0/widgets/bilan-annuel) |
-| Échanger avec la cellule | [Mes échanges](vigie-5.0/widgets/enseignants) |
-| Coordonner les suivis | [GPDS](vigie-5.0/widgets/gpds) |
-| Échanger avec la cellule | [Mes échanges](vigie-5.0/widgets/enseignants) |
-| Coordonner les suivis | [GPDS](vigie-5.0/widgets/gpds) |
+| 01 Piloter | Repérer les situations prioritaires et les retards |
+| 02 Préparer | Construire l’ordre du jour et vérifier les réexamens |
+| 03 Conduire | Créer une séance, renseigner la date et les présences, saisir les décisions |
+| 04 Agir | Attribuer les tâches et suivre leurs échéances |
+| 05 Suivre | Relire le parcours de l’élève et les effets des mesures |
+| 06 Évaluer | Préparer et archiver le bilan annuel |
 
-## Versions et licence
+### Enregistrer et clôturer
 
-La [documentation historique de la version 2](https://github.com/julientexier86/cellule-de-veille-grist/blob/f1e7b8a3720c0f3e513cd3c5e5383b1cb395253b/README.md) reste disponible pour les établissements qui utilisent cette ancienne édition.
+Dans **03 Conduire**, choisissez la séance et cliquez sur **Démarrer**. Sans statut, **Enregistrer le brouillon** conserve la saisie. Un brouillon reste à compléter avant la clôture.
 
-Licence [GNU AGPL v3.0](LICENSE). Projet réalisé avec l’assistance de Claude pour la conception, la programmation et la documentation initiale.
+À l’étape **2 · Décider**, le champ en gras **Décision prise** fournit la mesure reprise dans le courriel au professeur principal (PP). Gardez les observations internes dans le bilan. Une tâche est facultative. Pour en créer une, renseignez la description, le responsable et l’échéance.
+
+Choisissez un statut par fiche. Pour un suivi actif, une date de réexamen vide signifie « à la prochaine cellule ». Si vous précisez une date, elle doit être égale ou postérieure à la séance. Vérifiez le compteur, enregistrez la dernière fiche, cliquez sur **Clôturer** et attendez la mention **Clôturée**.
+
+### Préparer le retour au PP
+
+Dans la synthèse par classe, choisissez la séance clôturée et la classe. Vérifiez les élèves sélectionnés et relisez chaque mesure. Utilisez **Préparer le fichier Thunderbird (.eml)** si ce canal est autorisé par votre établissement. Ouvrez le fichier, saisissez l’adresse professionnelle du seul destinataire concerné et contrôlez le contenu avant envoi. VIGIE n’envoie aucun courriel automatiquement.
+
+## Mettre à jour un document existant
+
+Une nouvelle release ne modifie pas les documents déjà importés. Sauvegardez votre document complet dans un emplacement privé avant toute intervention. Conservez l’original jusqu’à la fin des vérifications.
+
+**Depuis la 5.0.0**, vous pouvez reprendre uniquement le formulaire sur une copie de votre document. Aucune nouvelle colonne n’est requise.
+
+1. Sur la copie, ouvrez **Enseignants · Mes échanges**, puis le menu **⋯ → Ouvrir la configuration** de la vue.
+2. Remplacez le contenu des onglets HTML et JavaScript par les sources [HTML](vigie-5.0/widgets/enseignants/widget.html) et [JavaScript](vigie-5.0/widgets/enseignants/widget.js) de la version Installation. Copiez le contenu brut de chaque fichier.
+3. Sélectionnez **Preview**, vérifiez le titre et les trois étapes, puis **Enregistrer**. Rechargez la page.
+4. Vérifiez les échanges existants et les habilitations. Faites les essais de transmission sur une copie fictive. Ce remplacement ciblé actualise seulement le formulaire.
+
+**Depuis une version antérieure**, le modèle vierge ne transfère pas automatiquement les élèves, les historiques ou les droits. Préparez une migration sur copie, comparez les effectifs et les décisions, puis testez les accès avant de basculer.
+
+## Dépannage
+
+| Difficulté | Vérification |
+| --- | --- |
+| Le guide affiche du code | Utilisez le [guide en ligne](https://julientexier86.github.io/repertoire-projets/vigie/). |
+| Le dépôt du signalement échoue | Vérifiez les champs obligatoires, l’adresse du compte connecté et son habilitation. Avant de recommencer, recherchez la demande dans le fil. |
+| La demande manque à l’ordre du jour | Vérifiez le rattachement dans le GPDS et l’intégration à la bonne séance. |
+| La clôture est bloquée | Recherchez les brouillons sans statut, les doublons et les dates antérieures à la séance. |
+| La synthèse reprend la réunion précédente | Vérifiez la clôture, actualisez la synthèse et contrôlez la séance sélectionnée. |
+
+## Sources et versions
+
+Les [dix modules intégrés](vigie-5.0/widgets) couvrent l’accueil, le mode d’emploi, les signalements, la fiche élève, les échéances, le compte rendu, la synthèse par classe, le bilan, les enseignants et le GPDS. Le dossier `vigie-5.0` regroupe les sources de la branche 5.0.x. Les fichiers de la release sont accompagnés de leurs [empreintes SHA-256](vigie-5.0/SHA256SUMS.txt).
+
+[Journal des modifications](CHANGELOG.md) · [Toutes les versions](https://github.com/julientexier86/cellule-de-veille-grist/releases) · [Contribuer](CONTRIBUTING.md)
+
+Conçu au collège Jean Jaurès de Gençay, académie de Poitiers. Licence [GNU AGPL v3](LICENSE).
