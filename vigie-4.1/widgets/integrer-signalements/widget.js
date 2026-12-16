@@ -63,7 +63,7 @@ document.addEventListener('click',function(ev){
   if(a==='one'){var r=by(S.sig,id);if(r&&S.target)run(plan([r]),'Signalement intégré à la '+ceLabel(c).toLowerCase()+'.');}
   else if(a==='all'){var l=S.sig.filter(function(r){return r.Statut==='Nouveau';});if(l.length&&S.target)run(plan(l),l.length+' signalement'+(l.length>1?'s':'')+' intégré'+(l.length>1?'s':'')+' à la '+ceLabel(c).toLowerCase()+'.');}
   else if(a==='close'){run([['UpdateRecord','Signalements',id,{Statut:'Classé'}]],'Signalement classé sans suite.');}
-  else if(a==='newce'){var mx=0;S.allCells.forEach(function(x){if((x.Numero||0)>mx)mx=x.Numero;});grist.docApi.applyUserActions([['AddRecord','Cellules',null,{Numero:mx+1,Phase:'En préparation'}]]).then(function(res){S.target=res.retValues[0];S.msg='Cellule n°'+(mx+1)+' créée : renseignez sa date dans « 1 · Saisie en séance ».';return load();});}
+  else if(a==='newce'){var mx=0;S.allCells.forEach(function(x){if((x.Numero||0)>mx)mx=x.Numero;});grist.docApi.applyUserActions([['AddRecord','Cellules',null,{Numero:mx+1,Phase:'En préparation'}]]).then(function(res){S.target=res.retValues[0];S.msg='Cellule n°'+(mx+1)+' créée : renseignez sa date dans « VIGIE · Accueil → 03 Conduire ».';return load();});}
 });
 var ready=false;
 function load(){return Promise.all(['Signalements','Eleves','Cellules','Suivis','Personnels'].map(function(n){return grist.docApi.fetchTable(n);})).then(function(a){S.sig=toRows(a[0]);S.el=toRows(a[1]);S.allCells=toRows(a[2]);S.ce=S.allCells.filter(c=>c.Phase==="En préparation"||c.Phase==="En cours");S.sv=toRows(a[3]);S.pers=toRows(a[4]);if(!S.target||!by(S.ce,S.target))S.target=defaultTarget();render();});}

@@ -16,7 +16,7 @@ Vous débutez ? Cliquez sur le lien ci-dessus, puis choisissez « J’installe V
 - [**Guide complet • PDF, 14 pages**](docs/VIGIE-Guide.pdf) — Installer VIGIE, importer les élèves, conduire une séance et préparer le bilan annuel.
 - [**Fiche de séance • PDF, 1 page**](docs/VIGIE-Fiche-seance.pdf) — Imprimer les vérifications à faire avant, pendant et après la réunion.
 
-Le guide du 16 décembre 2026 distingue le modèle public 4.1 de l’accueil 5.1 utilisé au collège. Les exemples sont fictifs. Pour une première prise en main, suivez l’exercice de la page 6.
+Le guide accompagne **VIGIE 4.1**. Le modèle contient déjà les six espaces de travail. Après l’import, ouvrez « VIGIE · Accueil » dans la colonne de gauche de Grist. Les exemples sont fictifs. Pour une première prise en main, suivez l’exercice de la page 6.
 
 ## Que contient le modèle du 13 décembre 2026 ?
 
@@ -44,7 +44,7 @@ Pour importer une liste dans « Base élèves », associez les colonnes du fichi
 
 ## Conduire une séance
 
-1. Dans « Saisie en séance », choisissez **Nouvelle cellule**. Renseignez la date et les présences, puis démarrez la séance.
+1. Dans « VIGIE · Accueil », ouvrez « 03 Conduire » puis choisissez **Nouvelle cellule**. Renseignez la date et les présences, puis démarrez la séance.
 2. Pour chaque élève, consignez la décision. Si elle appelle une action, créez une tâche, indiquez qui en est responsable et fixez une échéance.
 3. Ajoutez les tâches complémentaires, puis relisez les décisions et les échéances avant de clôturer.
 4. À la réunion suivante, consultez les échéances et la fiche de chaque élève pour faire le point sur les actions engagées.
@@ -59,7 +59,7 @@ Les liens ouvrent les fichiers sources HTML et JavaScript de chaque widget. Pour
 | --- | --- |
 | Configurer le modèle | [Mode d’emploi](vigie-4.1/widgets/mode-d-emploi) |
 | Préparer les situations à examiner | [Intégrer les signalements](vigie-4.1/widgets/integrer-signalements) |
-| Consigner les décisions et les tâches | [Saisie en séance](vigie-4.1/widgets/saisie-en-seance) |
+| Consigner les décisions et les tâches | [VIGIE · Accueil → 03 Conduire](vigie-4.1/widgets/saisie-en-seance) |
 | Relire le parcours individuel | [Fiche élève](vigie-4.1/widgets/fiche-eleve) |
 | Examiner les situations d’une classe | [Synthèse par classe](vigie-4.1/widgets/synthese-par-classe) |
 | Préparer le compte rendu de la réunion | [Compte rendu imprimable](vigie-4.1/widgets/compte-rendu-imprimable) |

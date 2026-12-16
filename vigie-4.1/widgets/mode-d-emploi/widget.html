@@ -1,4 +1,4 @@
-<section class="ctl"><b>Cellule de veille · V3</b><p>Initialiser les référentiels sur un modèle vierge. Préparer la séance, renseigner la date et les présences puis démarrer. À l’étape 2, choisir si la décision devient une tâche et lui donner une échéance. À l’étape 3, ajouter si besoin des tâches distinctes. Clôturer après vérification.</p><p>Seules les séances clôturées et datées alimentent le bilan. Les actions sont suivies dès leur création. Une séance clôturée peut être rouverte dans la saisie guidée.</p></section><style>
+<section class="ctl"><b>VIGIE 4.1 · Cellule de veille</b><p>Vérifier les référentiels puis ouvrir « VIGIE · Accueil » et choisir « 03 Conduire ». Préparer la séance, renseigner la date et les présences puis démarrer. À l’étape 2, choisir si la décision devient une tâche et lui donner une échéance. À l’étape 3, ajouter si besoin des tâches distinctes. Clôturer après vérification.</p><p>Seules les séances clôturées et datées alimentent le bilan. Les actions sont suivies dès leur création. Une séance clôturée peut être rouverte dans la saisie guidée.</p></section><style>
 *{box-sizing:border-box}body{margin:0;background:#F4F5FA;color:#161A33;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-size:15px;line-height:1.5}
 #w{max-width:920px;margin:0 auto;padding:20px 24px 40px}
 h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:26px 0 8px;color:#000091}h3{font-size:15.5px;margin:16px 0 4px}
@@ -14,7 +14,7 @@ code{background:#EEF1FF;border-radius:4px;padding:1px 5px;font-size:13px}
 <h1>Cellule de veille — mode d'emploi</h1>
 <p class="lead">Modèle vierge pour le suivi des élèves en cellule de veille. Ce document ne contient aucune donnée d'élève.</p>
 
-<div class="card"><h3 style="margin-top:0">Première utilisation : initialiser les référentiels</h3><p>Après l'import du modèle, les petites tables de référence (paramètres, indicateurs, motifs de repérage, personnels génériques) sont vides. Un clic suffit à les remplir. Le bouton ne crée que ce qui manque et peut être relancé sans risque.</p><p><button id="init" type="button" style="font:inherit;font-weight:600;border:0;color:#fff;background:#000091;border-radius:8px;padding:10px 18px;cursor:pointer">Initialiser les référentiels</button></p><p id="im" class="lead"></p></div>
+<div class="card"><h3 style="margin-top:0">Première utilisation • Vérifier les référentiels</h3><p>Les paramètres, les indicateurs, les motifs et les fonctions génériques sont déjà renseignés dans le modèle. Utilisez le bouton ci-dessous uniquement si des éléments manquent.</p><p><button id="init" type="button" style="font:inherit;font-weight:600;border:0;color:#fff;background:#000091;border-radius:8px;padding:10px 18px;cursor:pointer">Initialiser les référentiels</button></p><p id="im" class="lead"></p></div>
 <h2>1. Mettre le modèle en service</h2>
 <div class="card"><ol>
 <li><b>Faire une copie</b> du modèle (menu du document, « Enregistrer une copie ») et travailler uniquement dans la copie. Le modèle reste ainsi vierge pour les années suivantes.</li>
@@ -22,13 +22,13 @@ code{background:#EEF1FF;border-radius:4px;padding:1px 5px;font-size:13px}
 <li><b>Personnels</b> (page enfant « Personnels ») : remplacer les fonctions génériques par les noms réels des membres de la cellule et des professeurs principaux, avec leur fonction. Pour un départ, décocher « Actif » plutôt que supprimer la ligne.</li>
 <li><b>Élèves</b> (page « Base élèves ») : importer la liste de l'établissement (menu « Ajouter » → « Importer depuis un fichier »). Colonnes attendues : <code>Nom2</code>, <code>Prenom2</code>, <code>Classe</code>, <code>Prof_principal</code>, éventuellement <code>Naissance</code> et <code>Sexe</code>. Les autres colonnes se calculent seules. Un gabarit Excel prêt à remplir (gabarit-import-eleves.xlsx) est fourni avec le modèle.</li>
 <li><b>Droits d'accès</b> : inviter les membres de la cellule avec le rôle « Éditeur » et les lecteurs avec le rôle « Lecteur ». Les lecteurs ne voient pas les champs sensibles (voir §5).</li>
-<li><b>Première séance</b> : page « 1 · Saisie en séance » → « Nouvelle cellule ».</li>
+<li><b>Première séance</b> : page « VIGIE · Accueil → 03 Conduire » → « Nouvelle cellule ».</li>
 </ol></div>
 
 <h2>2. Les pages, dans l'ordre d'une séance</h2>
 <table>
 <tr><th>Page</th><th>À quoi elle sert</th></tr>
-<tr><td>1 · Saisie en séance</td><td>Pendant la séance : liste des élèves à examiner (triés par priorité), fiche en 3 étapes (bilan, décision, organisation), actions à engager. « Enregistrer et passer au suivant » enchaîne les élèves. La date de réexamen est obligatoire sauf pour une levée de veille.</td></tr>
+<tr><td>VIGIE · Accueil → 03 Conduire</td><td>Pendant la séance : liste des élèves à examiner (triés par priorité), fiche en 3 étapes (bilan, décision, organisation), actions à engager. « Enregistrer et passer au suivant » enchaîne les élèves. La date de réexamen est obligatoire sauf pour une levée de veille.</td></tr>
 <tr><td>2 · Tableau de bord</td><td>Indicateurs clés, listes à traiter (veilles trop longues, réexamens échus ou proches, actions en retard) et graphiques.</td></tr>
 <tr><td>3 · Ordre du jour</td><td>Préparation : élèves à examiner et raison (signalement, veille trop longue, réexamen échu ou proche).</td></tr>
 <tr><td>4 · Signalements</td><td>Signalements des enseignants (saisis à la main ou via le formulaire). Ils passent à « Traité » à l'enregistrement du suivi de l'élève.</td></tr>
