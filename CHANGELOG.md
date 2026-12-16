@@ -1,5 +1,27 @@
 # Journal des modifications
 
+## VIGIE 5.0 · Cellule de veille
+
+- **Installation** contient le modèle vierge. **Découverte** permet un essai sur six élèves fictifs. Importez chaque fichier séparément dans un espace Grist privé.
+- Une fiche sans statut peut être enregistrée en brouillon. Le statut reste nécessaire pour clôturer. Un réexamen sans date est prévu à la prochaine cellule. Le compteur applique la même règle.
+- Le champ **Décision prise** en gras alimente le brouillon du professeur principal. Relisez le texte et saisissez le destinataire avant tout envoi. La création de tâches est facultative.
+- La direction dispose des habilitations. Les enseignants et la cellule GPDS disposent de pages dédiées.
+
+[Guide interactif](https://julientexier86.github.io/repertoire-projets/vigie/) · [Dépôt et sources](https://github.com/julientexier86/cellule-de-veille-grist)
+
+Les contrôles des profils ont été simulés. Vérifiez les accès avec des comptes distincts sur des données fictives avant tout partage. Conservez votre ancien document privé. Le modèle vierge ne migre pas vos dossiers existants.
+
+## VIGIE 5.0 · Cellule de veille
+
+- **Installation** contient le modèle vierge. **Découverte** permet un essai sur six élèves fictifs. Importez chaque fichier séparément dans un espace Grist privé.
+- Une fiche sans statut peut être enregistrée en brouillon. Le statut reste nécessaire pour clôturer. Un réexamen sans date est prévu à la prochaine cellule. Le compteur applique la même règle.
+- Le champ **Décision prise** en gras alimente le brouillon du professeur principal. Relisez le texte et saisissez le destinataire avant tout envoi. La création de tâches est facultative.
+- La direction dispose des habilitations. Les enseignants et la cellule GPDS disposent de pages dédiées.
+
+[Guide interactif](https://julientexier86.github.io/repertoire-projets/vigie/) · [Dépôt et sources](https://github.com/julientexier86/cellule-de-veille-grist)
+
+Les contrôles des profils ont été simulés. Vérifiez les accès avec des comptes distincts sur des données fictives avant tout partage. Conservez votre ancien document privé. Le modèle vierge ne migre pas vos dossiers existants.
+
 ## Version 2.1 — novembre 2026
 
 - **Intégrer un signalement en un clic** : nouveau widget sur la page « 4 · Signalements ». Choix de la cellule cible, bouton « Intégrer » (ou « Tout intégrer »), création ou complément du suivi de l'élève avec les motifs cochés et le texte du signalement, passage du signalement à « À l'ordre du jour ». Nouvelle colonne `Cellule_integree` dans `Signalements`.
