@@ -1,6 +1,24 @@
-# Utiliser VIGIE 5.5.0
+# Utiliser VIGIE 5.6.0
 
 [Guide illustré des étapes et fiche de séance](VIGIE-Guide.pdf) · [Notice enseignant](formulaire-enseignant.md)
+
+## Restituer la séance
+
+Après la clôture, ouvrez **Restituer la séance** depuis l’accueil ou le menu de gauche. Vérifiez la date en haut de page. La dernière séance clôturée est sélectionnée par défaut.
+
+| Destinataire | Document | Points à vérifier |
+| --- | --- | --- |
+| Direction | Synthèse non nominative | Situations examinées, veilles maintenues ou levées, actions ouvertes et points à reprendre |
+| Membres habilités de la cellule | Relevé de décisions | Élève, classe, décision, responsable du suivi et réexamen |
+| Responsable d’action | Feuille de route | Uniquement ses actions ouvertes, les échéances et le prochain point |
+| Professeur principal | Communiquer avec les PP | Séance, classe et mesures à transmettre |
+| Membres habilités de la cellule | Compte rendu complet | Les observations confidentielles sont exclues par défaut |
+
+La synthèse reprend les décisions de la séance et l’avancement des actions au jour de la consultation. Cliquez sur **Actualiser** pour relire les données. Pour conserver un état daté, utilisez **Imprimer / PDF** et rangez le fichier dans l’espace privé de l’établissement.
+
+La **conclusion** est facultative et limitée à 350 caractères. Enregistrez-la sans nom ni détail identifiant. Après relecture, cochez la case pour l’inclure dans la synthèse.
+
+Dans **Feuille de route**, choisissez un responsable, relisez ses actions et téléchargez le brouillon `.eml`. Complétez et vérifiez le destinataire dans votre messagerie. Aucun message n’est envoyé automatiquement.
 
 ## Les six espaces de l’accueil
 

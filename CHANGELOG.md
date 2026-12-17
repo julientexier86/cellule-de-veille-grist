@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 5.6.0 · 17 décembre 2026 · Restituer la séance
+
+- Synthèse de direction, relevé de décisions et feuilles de route individuelles avec brouillons de courriel.
+- Conclusion facultative dans Cellules, incluse après vérification de son anonymat.
+- Accès au compte rendu complet et aux courriels des PP depuis la restitution.
+
 ## 5.5.0 · 16 décembre 2026 · De la séance au courriel du professeur principal
 
 - **Agir → Communiquer avec les PP** ouvre la dernière séance clôturée. Les raccourcis de l’accueil et de fin de séance donnent accès au même outil. Chaque classe a son brouillon Thunderbird, à relire avant téléchargement individuel ou groupé.

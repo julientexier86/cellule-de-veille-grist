@@ -203,3 +203,8 @@ Les identifiants (colonnes `Eleve`, `Cellule`, `Responsable`…) sont des réfé
 | `Pct_realisees` | Numeric | saisie |  |
 | `Actions` | Int | saisie |  |
 | `Notes` | Text | saisie |  |
+
+
+## Restitution depuis la version 5.6
+
+`Cellules.Conclusion` est une colonne texte facultative. Le widget limite la saisie à 350 caractères. La feuille de route sélectionne les actions de la séance par responsable et écarte les actions réalisées ou abandonnées.
